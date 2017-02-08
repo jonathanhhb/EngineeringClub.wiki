@@ -19,8 +19,11 @@ From the pi, install git and download the script here via:
 
 git clone https://github.com/jonathanhhb/EngineeringClub.git
 
-Then edit /home/pi/.bashrc
+(This copies my code to your local system.)
 
-and add a single line at the end:
+Now copy the "init_script" instructions from this page:
 
-/home/pi/EngineeringClub/showip.py
+https://learn.adafruit.com/drive-a-16x2-lcd-directly-with-a-raspberry-pi/init-script
+
+(copy that code, do the 'chmod', and the line below).
+This makes it so your Pi displays the IP address on the LCD at boot.
