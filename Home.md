@@ -7,7 +7,9 @@ Mod-WSGI:
 http://modwsgi.readthedocs.io/en/develop/user-guides/quick-configuration-guide.html
 
 ### Dependencies (for turning on LEDs, LCDs, motors, etc.)
-https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/
+GPIO_ZERO: https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/
+
+PIGPIO: http://abyz.co.uk/rpi/pigpio/python.html
 
 ### LCD
 Follow the instructions here:
