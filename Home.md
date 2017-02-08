@@ -23,4 +23,4 @@ Then edit /home/pi/.bashrc
 
 and add a single line at the end:
 
-/home/pi/LCD/showip.py
+/home/pi/EngineeringClub/showip.py
