@@ -1,5 +1,9 @@
-Welcome to the EngineeringClub wiki!
+# Welcome to the EngineeringClub wiki!
 
+## Dependencies:
+https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/
+
+## LCD
 Follow the instructions here:
 http://www.raspberrypi-spy.co.uk/2012/07/16x2-lcd-module-control-using-python/
 
