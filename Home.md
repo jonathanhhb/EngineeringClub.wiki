@@ -2,6 +2,35 @@
 
 ## Raspberry Pi
 
+### Bootstrapping the Pi
+
+1) Write raspbian-jessie image to microsdcard using Win32DiskImager
+2) Turn on pi while physically connected over ethernet to a router
+3) Log in to the router to find the LAN ip.
+4) ssh to the pi from laptop using that LAN ip. id=pi, password=raspberry. Windows users download and use putty for this. 
+5) Configure wireless access vi:
+
+    nano /etc/wpa_supplicant/wpa_supplicant.conf
+
+Add something like:
+
+    network={
+        ssid="<wifi id>"
+        psk="<wifi password>"
+        id_str="home"
+    }
+
+    network={
+        ssid="NCA Students"
+        key_mgmt=NONE
+        id_str="school"
+    }
+
+6) Refresh all the libraries on the system. Just needs to be done 1x at startup.
+
+    sudo apt-get update
+    sudo apt-get upgrade (this takes a while!)
+
 ### Webserver Stuff
 Mod-WSGI:
 http://modwsgi.readthedocs.io/en/develop/user-guides/quick-configuration-guide.html
