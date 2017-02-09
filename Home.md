@@ -42,11 +42,11 @@ https://learn.adafruit.com/drive-a-16x2-lcd-directly-with-a-raspberry-pi/init-sc
 This makes it so your Pi displays the IP address on the LCD at boot.
 
 ### LED Control
-Copy the led_switch.py file to /var/www/html/wsgi-scripts/
+Copy the led_switch.py file to /var/www/wsgi/
 
-    cp led_switch.py /var/www/html/wsgi-scripts/
+    cp led_switch.py /var/www/wsgi/myapp.wsgi
 
 Give it execute permissions
 
-    cd /var/www/html/wsgi-scripts/
-    chmod +x led_switch.py
+    cd /var/www/wsgi
+    chmod +x myapp.wsgi
