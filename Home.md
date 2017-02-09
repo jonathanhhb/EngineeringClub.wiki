@@ -7,12 +7,13 @@ Mod-WSGI:
 http://modwsgi.readthedocs.io/en/develop/user-guides/quick-configuration-guide.html
 
     pi@raspberrypi:~ sudo apt-get install -y libapache2-mod-wsgi
+    pi@raspberrypi:~ sudo nano vi /etc/apache2/apache2.conf
     pi@raspberrypi:~ sudo service apache2 restart
-    pi@raspberrypi:~ sudo /etc/apache2/sites-enabled/000-default.conf
 
-    WSGIScriptAlias /myapp /var/www/wsgi-scripts/myapp.wsgi
+    WSGIScriptAlias /myapp /var/www/wsgi/myapp.wsgi
 
-    pi@raspberrypi:~ sudo nano /var/www/wsgi-scripts/myapp.wsgi
+    pi@raspberrypi:~ sudo mkdir /var/www/wsgi
+    pi@raspberrypi:~ sudo nano /var/www/wsgi/myapp.wsgi
 
 ### Dependencies (for turning on LEDs, LCDs, motors, etc.)
 GPIO_ZERO: https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/
