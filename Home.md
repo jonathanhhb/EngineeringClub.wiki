@@ -34,7 +34,10 @@ This makes it so your Pi displays the IP address on the LCD at boot.
 
 ### LED Control
 Copy the led_switch.py file to /var/www/html/wsgi-scripts/
+
     cp led_switch.py /var/www/html/wsgi-scripts/
+
 Give it execute permissions
+
     cd /var/www/html/wsgi-scripts/
     chmod +x led_switch.py
