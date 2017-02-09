@@ -32,7 +32,10 @@ Add something like:
     sudo apt-get upgrade (this takes a while!)
 
 ### Webserver Stuff
-Mod-WSGI:
+## Apache
+     pi@raspberrypi:~ $ sudo apt-get install apache2
+
+## Mod-WSGI:
 http://modwsgi.readthedocs.io/en/develop/user-guides/quick-configuration-guide.html
 
     pi@raspberrypi:~ sudo apt-get install -y libapache2-mod-wsgi
