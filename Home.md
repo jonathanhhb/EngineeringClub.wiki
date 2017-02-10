@@ -39,13 +39,14 @@ Add something like:
 http://modwsgi.readthedocs.io/en/develop/user-guides/quick-configuration-guide.html
 
     pi@raspberrypi:~ sudo apt-get install -y libapache2-mod-wsgi
-    pi@raspberrypi:~ sudo nano vi /etc/apache2/apache2.conf
-    pi@raspberrypi:~ sudo service apache2 restart
+    pi@raspberrypi:~ sudo nano /etc/apache2/apache2.conf
+
+Add this line to the end of that file:
 
     WSGIScriptAlias /myapp /var/www/wsgi/myapp.wsgi
 
     pi@raspberrypi:~ sudo mkdir /var/www/wsgi
-    pi@raspberrypi:~ sudo nano /var/www/wsgi/myapp.wsgi
+    pi@raspberrypi:~ sudo service apache2 restart
 
 ### Dependencies (for turning on LEDs, LCDs, motors, etc.)
 ## GPIO_ZERO
@@ -56,7 +57,11 @@ https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-co
 
 Get & install it from this link (Download): http://abyz.co.uk/rpi/pigpio/python.html
 
+To run now:
     sudo pigpiod
+
+To have run on boot:
+    sudo systemctl enable pigpiod
 
 or better
 
