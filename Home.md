@@ -48,11 +48,19 @@ http://modwsgi.readthedocs.io/en/develop/user-guides/quick-configuration-guide.h
     pi@raspberrypi:~ sudo nano /var/www/wsgi/myapp.wsgi
 
 ### Dependencies (for turning on LEDs, LCDs, motors, etc.)
-GPIO_ZERO: https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/
+## GPIO_ZERO
 
-PIGPIO: http://abyz.co.uk/rpi/pigpio/python.html
+https://www.raspberrypi.org/blog/gpio-zero-a-friendly-python-api-for-physical-computing/
+
+## PIGPIO
+
+Get & install it from this link (Download): http://abyz.co.uk/rpi/pigpio/python.html
 
     sudo pigpiod
+
+or better
+
+    sudo systemctl enable pigpiod 
 
 From the pi, install git (if you don't already have it) and download the scripts here via:
 
