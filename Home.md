@@ -95,3 +95,7 @@ Give it execute permissions
 
     cd /var/www/wsgi
     chmod +x myapp.wsgi
+
+### Servos
+
+https://learn.adafruit.com/adafruits-raspberry-pi-lesson-8-using-a-servo-motor/software
